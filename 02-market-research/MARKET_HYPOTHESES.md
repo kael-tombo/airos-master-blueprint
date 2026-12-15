@@ -1,0 +1,5 @@
+# Market hypotheses and research plan
+
+Generative AI changes the cost of producing applications and job descriptions; volume is not quality. AI-assisted engineering changes the meaning of practical assessment. Task-level automation creates demand for workforce reskilling. Geography, language and credential portability can limit opportunity access.
+
+These are hypotheses to validate, not measured market size. Interview technical hiring managers, recruiters, candidates, universities and industrial employers. Observe recent hiring workflows, measure baseline recruiter time, time to feedback, qualified interview conversion, assessment completion and buyer budget. Compare existing ATS, job boards, assessment platforms, talent intelligence and learning products. Use dated primary sources and distinguish forecast from observed outcomes. Test demand with paid pilots rather than invented traction.

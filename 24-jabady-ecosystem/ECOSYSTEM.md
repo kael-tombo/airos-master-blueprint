@@ -1,0 +1,3 @@
+# Jabady ecosystem
+
+CENTRAL-BRAIN shared execution infrastructure; AIROS Talent & Work Intelligence; other Jabady products may use the same infrastructure under independent project identities. Potential public-facing collaborations: concierge explains approved offerings, distribution supports authorized recruitment marketing, language technology supports localization, consulting supports enterprise transformation. No automatic cross-product data sharing. Each domain owns its business state and privacy obligations.

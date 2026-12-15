@@ -1,0 +1,3 @@
+# Revenue hypotheses
+
+Employer SaaS, per-assessment fees, enterprise licensing, private deployment, governed API usage, candidate premium productivity, institutional licensing and workforce transformation services. Illustrative earlier pricing hypotheses: starter $99–249/month, growth $399–999/month, assessments $3–12 each, enterprise $15k–100k/year; not validated pricing. Track gross margin after inference, sandbox and human review costs; acquisition, retention, conversion, paid pilots and support burden. Avoid charging candidates for access to fair hiring review.

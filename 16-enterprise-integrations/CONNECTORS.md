@@ -1,0 +1,3 @@
+# Enterprise integrations
+
+Prioritize authorized ATS feeds, calendars, enterprise OIDC and HRIS/LMS connectors based on pilot demand. Use versioned contracts, scoped OAuth/service credentials, sync cursors, deduplication, rate limits, event replay and explicit error states. Never scrape against source restrictions. Candidate communications and external applications require authorization. Future public APIs and webhooks need tenant scoping, quotas, versioning and developer documentation.

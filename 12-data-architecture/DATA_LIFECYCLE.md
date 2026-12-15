@@ -1,0 +1,3 @@
+# Data lifecycle
+
+Persist critical records with constraints, tenant ownership, migrations, backups and restore tests. Redis is not source of truth. Store original documents in authorized object storage; version extracted text, chunks, embeddings and evidence. Retrieval filters before ranking; recheck authorization at read. Delete or expire copies in database, object storage, vectors, caches, Brain inputs/outputs, logs, runtime artifacts, provider systems and backups according to documented obligations. Record lawful basis and purpose; isolate candidate private career data from employer access. No shared model training by default. Data rights requests need tracked completion and explicit exceptions.

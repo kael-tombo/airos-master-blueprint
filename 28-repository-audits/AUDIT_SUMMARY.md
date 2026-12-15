@@ -1,0 +1,3 @@
+# Historical audit summary
+
+Earlier static inspection of the AI Recruitment OS suggested a modular FastAPI/Next.js application rather than independently deployed microservices. Areas to recheck: mock model fallbacks, in-memory state, heuristic assessment results, untrusted code execution, duplicate matching paths, tenant/resource authorization, dependency versions and route-only tests. Findings are historical and must be verified against current code before remediation. No runtime tests executed in this documentation release. Private Brain source and internal details excluded from this public archive.

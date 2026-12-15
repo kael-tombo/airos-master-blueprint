@@ -1,0 +1,3 @@
+# Research agenda
+
+Explore portable capability evidence, AI-assisted professional simulation, occupation/task graphs, industrial competency, multilingual retrieval, workforce scenario models and privacy-preserving aggregate intelligence. Research hypothesis must include dataset provenance, benchmark, baseline, limitations, ethical review and measurable outcome. No speculative human potential scores or unsupported individual attrition prediction.

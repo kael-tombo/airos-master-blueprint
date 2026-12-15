@@ -1,0 +1,3 @@
+# Deployment
+
+Separate Compose deployments, separate databases, private authenticated network between API and Brain, isolated assessment workers. Production TLS, secrets manager, least privilege, readiness and liveness, environment-specific projects, no production mock provider. Add proxy rate limiting, cost caps, observability, backups, restore tests, CI/CD and rollback. Non-AI functions survive Brain outage; AI work deferred or explicitly unavailable. Outbox, idempotent submission, webhook inbox and reconciliation. No silent fake fallback.

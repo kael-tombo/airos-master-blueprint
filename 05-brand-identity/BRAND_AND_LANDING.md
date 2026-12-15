@@ -1,0 +1,5 @@
+# Brand and landing page
+
+Working name AIROS; category Talent & Work Intelligence; tagline Opportunity meets capability; A Jabady product initiative. Trademark and domain not cleared. Premium restrained navy/teal, accessible contrast, clear typography, responsive layout, light/dark design tokens. Avoid generic AI gradients.
+
+Landing order: navigation, hero, employment problems, candidate/employer solutions, assessments, evidence, workforce, ecosystem, trust, availability, integrations, pilot CTA, footer. Hero: Discover genuine opportunities, demonstrate real skills and build better hiring workflows through evidence-first AI. Distinguish available, pilot, beta, planned, research, disabled and deprecated. No fabricated logos, testimonials, traction or working buttons. Public routes: products, solutions, industries, professionals, employers, institutions, developers, trust, pricing, about and contact. SEO metadata and keyboard accessibility must be tested.

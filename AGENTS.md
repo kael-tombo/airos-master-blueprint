@@ -1,0 +1,3 @@
+# Agent instructions
+
+Read MASTER_INDEX.md and VERSION.md first. Preserve history; label founder statements, observed evidence, proposed decisions and open questions separately. Each product specification must cover user problem, outcome, workflow, architecture, security, acceptance tests, metrics and commercial validation. Never claim implementation or tests without evidence. Do not publish private code, credentials, personal details or candidate records. Keep Mermaid source editable; review links and version changes. Implementation work belongs in the respective application repository.

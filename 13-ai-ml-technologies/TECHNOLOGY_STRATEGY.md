@@ -1,0 +1,3 @@
+# Technology strategy
+
+Candidate stack: FastAPI, Python, Next.js, TypeScript, PostgreSQL, pgvector, Redis, object storage. PyMuPDF/python-docx or benchmarked Docling/PaddleOCR for extraction. Hybrid lexical/vector retrieval and reranking; benchmark multilingual E5/BGE-M3 or permitted alternatives. Speech: Whisper/faster-whisper, WebRTC/LiveKit as candidates. OpenTelemetry and structured traces. Use CENTRAL-BRAIN for model routing and execution; no second orchestration runtime. Local model serving candidates include vLLM and llama.cpp subject to hardware, licence and privacy review. Do not require every technology; use actual benchmarks, operational needs and cost.

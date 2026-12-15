@@ -1,0 +1,3 @@
+# Industry opportunities
+
+Technical hiring first: software, AI, data, DevOps, architecture. Industrial competence: mining, energy, logistics and construction with role-specific safety credentials and expert-reviewed simulation. University graduate employability: practical evidence and career pathways. Healthcare and finance require qualified reviewers and regulatory validation. Madagascar/Africa: multilingual, low-bandwidth experiences and employer partnerships; global mobility: official work authorization information and credential equivalence. All are proposed, not live products.

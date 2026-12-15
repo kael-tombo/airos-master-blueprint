@@ -1,0 +1,3 @@
+# Trust and security
+
+Threat model: broken resource authorization, cross-tenant data exposure, prompt injection, callback forgery/replay, SSRF, malicious upload, untrusted code, secrets, dependencies, provider transfers, logs, cost abuse. Least privilege, scoped grants, signature validation, idempotency, rate limits, private network, retention, audit and incident response. No face/emotion/accent suitability scoring; no universal employability score; no autonomous adverse decisions. Human review must be meaningful, with correction and appeal mechanisms. Review jurisdiction-specific employment and data protection obligations before deployment (EU AI Act/GDPR, Madagascar, GCC and other markets); no compliance certification implied.

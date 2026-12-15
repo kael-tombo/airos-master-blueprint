@@ -1,0 +1,3 @@
+# Engineering standards
+
+Every story: ID, pain point, actor, outcome, scope/non-goals, dependencies, design, privacy/security, acceptance criteria, tests, actual evidence and rollback. Vertical slices over disconnected UI and APIs. Never fake AI, embeddings, test results, analytics, customer claims or integrations. Preserve working code; classify KEEP/MIGRATE/ADAPT/REMOVE/EXTEND. Document architecture decisions and changes in worklog. Explicit planned/pilot/available states. Request approval for destructive actions, sensitive transfers, paid operations and production deployments.
